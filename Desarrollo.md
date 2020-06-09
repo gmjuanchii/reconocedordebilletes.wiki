@@ -1,4 +1,4 @@
-# Desarrollo
+# Armar entorno de Desarrollo
 El proyecto se encuentra desarrollado en lenguaje **Java** y **C++** mientras que el entorno de desarrollo sugerido es **Android Studio** (IDE oficial de Google).
 
 Para comenzar a desarrollar en la aplicacion, es necesario armar el entorno de desarrollo. Para esto le ofrecemos 2 opciones:
